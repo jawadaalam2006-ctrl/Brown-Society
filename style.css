@@ -658,32 +658,45 @@ a {
 /* ---------- Responsive (mobile) ---------- */
 @media (max-width: 768px) {
   .nav-bar {
-    flex-direction: column;
-    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
     padding: 10px 0;
     gap: 8px;
   }
 
+  .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
   .brand-name {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
+    white-space: nowrap;
   }
 
   .brand-slogan {
-    font-size: 0.75rem;
+    font-size: 0.65rem;
+    white-space: nowrap;
+  }
+
+  .nav-bar nav {
+    flex: 0 0 auto;
   }
 
   .nav-links {
-    width: 100%;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 8px;
+    width: auto;
+    flex-wrap: nowrap;
+    gap: 6px;
   }
 
   .nav-links a {
     display: inline-block;
     text-align: center;
-    padding: 8px 12px;
-    font-size: 0.88rem;
+    white-space: nowrap;
+    padding: 7px 9px;
+    font-size: 0.78rem;
   }
 
   .hero-inner {
@@ -728,6 +741,29 @@ a {
 
   .page-hero h1 {
     font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav-bar {
+    gap: 6px;
+  }
+
+  .brand-name {
+    font-size: 0.95rem;
+  }
+
+  .brand-slogan {
+    display: none;
+  }
+
+  .nav-links {
+    gap: 4px;
+  }
+
+  .nav-links a {
+    padding: 6px 7px;
+    font-size: 0.72rem;
   }
 }
 
