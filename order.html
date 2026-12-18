@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Now | Brown Society</title>
+  <meta name="description" content="Place your order at Brown Society. Fresh coffee and treats, ready for you.">
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / MENU ==================== -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Brown Society</span>
+        <span class="brand-slogan">Fresh coffee, warm moments.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Menu</a></li>
+          <li><a href="order.html" class="active">Order Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Place Your Order</h1>
+      <p>Fill in the form below and we'll confirm your order by phone. Fresh and fast!</p>
+    </div>
+  </section>
+
+  <!-- ==================== ORDER FORM ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="order-layout">
+
+        <!-- Form -->
+        <div class="order-form-wrap">
+          <h2 style="margin-bottom: 6px; color: #2C2420; font-size: 1.5rem;">Order Details</h2>
+          <p style="color: #6a5f58; margin-bottom: 24px;">All fields are required so we can prepare your order smoothly.</p>
+
+          <form id="orderForm" onsubmit="return false;">
+            <!-- Name -->
+            <div class="form-group">
+              <label for="customerName">Full Name</label>
+              <input type="text" id="customerName" name="customerName" placeholder="Enter your full name">
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 0300 1234567">
+            </div>
+
+            <!-- Item selection -->
+            <div class="form-group">
+              <label for="item">Select Item</label>
+              <select id="item" name="item" onchange="updateTotal()">
+                <option value="">-- Choose an item --</option>
+                <option value="Cappuccino">Cappuccino - PKR 550</option>
+                <option value="Cafe Latte">Cafe Latte - PKR 600</option>
+                <option value="Iced Mocha">Iced Mocha - PKR 750</option>
+                <option value="Chocolate Brownie">Chocolate Brownie - PKR 450</option>
+                <option value="Club Sandwich">Club Sandwich - PKR 850</option>
+                <option value="Croissant">Croissant - PKR 400</option>
+              </select>
+            </div>
+
+            <!-- Quantity -->
+            <div class="form-group">
+              <label for="quantity">Quantity</label>
+              <input type="number" id="quantity" name="quantity" min="1" value="1" onchange="updateTotal()" oninput="updateTotal()">
+              <p class="form-note">Tip: Order 5 or more items to get free delivery.</p>
+            </div>
+
+            <!-- Live total display -->
+            <div class="total-box" id="total-display">
+              Select an item and quantity to see your estimated total.
+            </div>
+
+            <!-- Submit button -->
+            <p style="margin-top: 24px;">
+              <button type="button" class="btn" onclick="placeOrder()">Place Order</button>
+            </p>
+
+            <!-- Message area (error / success) -->
+            <div id="form-message" class="form-message"></div>
+          </form>
+        </div>
+
+        <!-- Order summary / info side panel -->
+        <div class="order-summary">
+          <h3>Order Summary</h3>
+          <p>Freshly prepared with quality ingredients. Here's what you get when you order from us:</p>
+          <ul>
+            <li>Freshly made drinks and food</li>
+            <li>Order confirmation by phone</li>
+            <li>Ready for pickup or delivery</li>
+          </ul>
+
+          <p><strong>Delivery rule:</strong></p>
+          <p>Orders of <strong>5 or more items</strong> get <strong>FREE delivery</strong>. Smaller orders have a standard delivery charge.</p>
+
+          <p style="margin-top: 18px;"><strong>Need help?</strong></p>
+          <p>Call us at <strong>+92 300 1234567</strong><br>
+          Monday - Saturday, 8:00 AM - 10:00 PM</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Brown Society</span>
+          <p>Fresh coffee, warm moments. Your cozy spot for coffee, snacks, and sweet treats.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Menu</a>
+          <a href="order.html">Order Now</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Shop 5, Food Street, Lahore</p>
+          <p>+92 300 1234567</p>
+          <p>hello@brownsociety.pk</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Brown Society. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

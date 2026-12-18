@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="2200" viewBox="0 0 390 2200">
+  <defs><style>.poppins { font-family: 'Poppins', Arial, sans-serif; }</style></defs>
+  <rect width="390" height="2200" fill="#FFF9F5"/>
+  <text x="20" y="35" class="poppins" font-size="13" fill="#6B4F3A" font-weight="600">FIGMA REFERENCE — HOME (MOBILE)</text>
+  <text x="20" y="55" class="poppins" font-size="10" fill="#6a5f58">Brown Society | Poppins | #6B4F3A #F6F1EC #2C2420</text>
+
+  <rect x="20" y="75" width="350" height="170" fill="#F6F1EC" stroke="#E8DDD4"/>
+  <text x="40" y="115" class="poppins" font-size="24" fill="#6B4F3A" font-weight="700">Brown Society</text>
+  <text x="40" y="135" class="poppins" font-size="11" fill="#6a5f58">Fresh coffee, warm moments.</text>
+  <rect x="40" y="150" width="310" height="36" rx="6" fill="#6B4F3A"/>
+  <text x="175" y="173" class="poppins" font-size="13" fill="#FFFFFF" font-weight="500">Home</text>
+  <rect x="40" y="192" width="310" height="36" rx="6" fill="#FFFFFF" stroke="#E8DDD4"/>
+  <text x="175" y="215" class="poppins" font-size="13" fill="#2C2420">Menu</text>
+
+  <rect x="20" y="245" width="350" height="520" fill="#F6F1EC"/>
+  <rect x="40" y="275" width="140" height="28" rx="14" fill="#FFFFFF"/>
+  <text x="52" y="294" class="poppins" font-size="9" fill="#6B4F3A" font-weight="600">BREWED FRESH DAILY</text>
+  <text x="40" y="345" class="poppins" font-size="30" fill="#2C2420" font-weight="700">Good coffee,</text>
+  <text x="40" y="382" class="poppins" font-size="30" fill="#6B4F3A" font-weight="700">good mood.</text>
+  <text x="40" y="420" class="poppins" font-size="12" fill="#5a504a">Welcome to Brown Society, your cozy spot</text>
+  <text x="40" y="438" class="poppins" font-size="12" fill="#5a504a">for fresh coffee, snacks, and sweet treats.</text>
+  <rect x="40" y="480" width="310" height="46" rx="6" fill="#6B4F3A"/>
+  <text x="155" y="509" class="poppins" font-size="14" fill="#FFFFFF" font-weight="600">Order Now</text>
+  <rect x="40" y="545" width="310" height="190" rx="14" fill="#E6DCD3" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="150" y="645" class="poppins" font-size="13" fill="#6B4F3A">Hero Image</text>
+
+  <text x="145" y="815" class="poppins" font-size="10" fill="#6B4F3A" font-weight="600" letter-spacing="2">CUSTOMER FAVORITES</text>
+  <text x="110" y="845" class="poppins" font-size="26" fill="#2C2420" font-weight="700">Featured Picks</text>
+
+  <rect x="35" y="870" width="320" height="300" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="35" y="870" width="320" height="170" rx="14" fill="#EAE0D6"/>
+  <rect x="35" y="1020" width="320" height="20" fill="#FFFFFF"/>
+  <text x="150" y="960" class="poppins" font-size="12" fill="#6B4F3A">Product Image</text>
+  <text x="55" y="1075" class="poppins" font-size="17" fill="#2C2420" font-weight="600">Cappuccino</text>
+  <text x="55" y="1100" class="poppins" font-size="11" fill="#6a5f58">Rich espresso topped with velvety foam.</text>
+  <text x="55" y="1145" class="poppins" font-size="18" fill="#6B4F3A" font-weight="700">PKR 550</text>
+
+  <rect x="35" y="1190" width="320" height="300" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="35" y="1190" width="320" height="170" rx="14" fill="#EAE0D6"/>
+  <rect x="35" y="1340" width="320" height="20" fill="#FFFFFF"/>
+  <text x="150" y="1280" class="poppins" font-size="12" fill="#6B4F3A">Product Image</text>
+  <text x="55" y="1395" class="poppins" font-size="17" fill="#2C2420" font-weight="600">Chocolate Brownie</text>
+  <text x="55" y="1420" class="poppins" font-size="11" fill="#6a5f58">Fudgy, warm, and full of chocolate.</text>
+  <text x="55" y="1465" class="poppins" font-size="18" fill="#6B4F3A" font-weight="700">PKR 450</text>
+
+  <rect x="35" y="1510" width="320" height="300" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="35" y="1510" width="320" height="170" rx="14" fill="#EAE0D6"/>
+  <rect x="35" y="1660" width="320" height="20" fill="#FFFFFF"/>
+  <text x="150" y="1600" class="poppins" font-size="12" fill="#6B4F3A">Product Image</text>
+  <text x="55" y="1715" class="poppins" font-size="17" fill="#2C2420" font-weight="600">Iced Mocha</text>
+  <text x="55" y="1740" class="poppins" font-size="11" fill="#6a5f58">Chilled espresso, chocolate, and milk.</text>
+  <text x="55" y="1785" class="poppins" font-size="18" fill="#6B4F3A" font-weight="700">PKR 750</text>
+
+  <rect x="20" y="1840" width="350" height="170" fill="#6B4F3A"/>
+  <text x="85" y="1885" class="poppins" font-size="22" fill="#FFFFFF" font-weight="700">A Little Treat For You</text>
+  <text x="60" y="1915" class="poppins" font-size="11" fill="#F6F1EC">Tap to reveal today's special offer.</text>
+  <rect x="110" y="1940" width="170" height="44" rx="6" fill="#FFFFFF"/>
+  <text x="140" y="1968" class="poppins" font-size="13" fill="#6B4F3A" font-weight="600">Today's Offer</text>
+
+  <rect x="20" y="2030" width="350" height="140" fill="#2C2420"/>
+  <text x="40" y="2075" class="poppins" font-size="20" fill="#F6F1EC" font-weight="700">Brown Society</text>
+  <text x="40" y="2100" class="poppins" font-size="11" fill="#D9CFC6">Fresh coffee, warm moments.</text>
+  <text x="40" y="2130" class="poppins" font-size="10" fill="#BBA99D">Home | Menu | Order Now</text>
+  <text x="40" y="2155" class="poppins" font-size="10" fill="#BBA99D">© 2026 Brown Society</text>
+</svg>

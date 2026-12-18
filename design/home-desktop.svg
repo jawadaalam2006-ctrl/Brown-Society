@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2200" viewBox="0 0 1440 2200">
+  <defs>
+    <style>.poppins { font-family: 'Poppins', Arial, sans-serif; }</style>
+  </defs>
+  <rect width="1440" height="2200" fill="#FFF9F5"/>
+  <text x="60" y="50" class="poppins" font-size="20" fill="#6B4F3A" font-weight="600">FIGMA DESIGN REFERENCE — HOME PAGE (DESKTOP) — Brown Society</text>
+  <text x="60" y="78" class="poppins" font-size="14" fill="#6a5f58">Colors: #6B4F3A (Coffee Brown)  #F6F1EC (Cream)  #2C2420 (Espresso)  |  Font: Poppins  |  Layout: Flexbox</text>
+
+  <!-- Header bar -->
+  <rect x="60" y="110" width="1320" height="90" rx="0" fill="#F6F1EC" stroke="#E8DDD4"/>
+  <text x="100" y="150" class="poppins" font-size="30" fill="#6B4F3A" font-weight="700">Brown Society</text>
+  <text x="100" y="175" class="poppins" font-size="13" fill="#6a5f58">Fresh coffee, warm moments.</text>
+  <rect x="1000" y="135" width="90" height="40" rx="6" fill="#6B4F3A"/>
+  <text x="1025" y="161" class="poppins" font-size="14" fill="#FFFFFF" font-weight="500">Home</text>
+  <text x="1125" y="161" class="poppins" font-size="14" fill="#2C2420" font-weight="500">Menu</text>
+  <text x="1215" y="161" class="poppins" font-size="14" fill="#2C2420" font-weight="500">Order Now</text>
+
+  <!-- Hero section -->
+  <rect x="60" y="200" width="1320" height="520" fill="#F6F1EC"/>
+  <rect x="120" y="290" width="160" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="140" y="312" class="poppins" font-size="12" fill="#6B4F3A" font-weight="600">BREWED FRESH DAILY</text>
+  <text x="120" y="390" class="poppins" font-size="52" fill="#2C2420" font-weight="700">Good coffee,</text>
+  <text x="120" y="450" class="poppins" font-size="52" fill="#6B4F3A" font-weight="700">good mood.</text>
+  <text x="120" y="500" class="poppins" font-size="16" fill="#5a504a">Welcome to Brown Society, your cozy neighborhood spot for</text>
+  <text x="120" y="525" class="poppins" font-size="16" fill="#5a504a">freshly brewed coffee, tasty snacks, and sweet treats.</text>
+  <rect x="120" y="560" width="170" height="52" rx="6" fill="#6B4F3A"/>
+  <text x="160" y="593" class="poppins" font-size="16" fill="#FFFFFF" font-weight="600">Order Now</text>
+  <rect x="860" y="250" width="440" height="420" rx="16" fill="#E6DCD3" stroke="#FFFFFF" stroke-width="6"/>
+  <text x="1015" y="455" class="poppins" font-size="18" fill="#6B4F3A" font-weight="500">Hero Image</text>
+  <text x="1015" y="480" class="poppins" font-size="13" fill="#6B4F3A">(Coffee cup)</text>
+
+  <!-- Featured section heading -->
+  <text x="635" y="810" class="poppins" font-size="13" fill="#6B4F3A" font-weight="600" letter-spacing="2">CUSTOMER FAVORITES</text>
+  <text x="580" y="850" class="poppins" font-size="36" fill="#2C2420" font-weight="700">Featured Picks</text>
+  <text x="490" y="885" class="poppins" font-size="15" fill="#6a5f58">Our most-loved drinks and treats, made with care and served with a smile.</text>
+
+  <!-- Product cards -->
+  <rect x="120" y="930" width="360" height="420" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="120" y="930" width="360" height="240" rx="14" fill="#EAE0D6"/>
+  <rect x="120" y="1140" width="360" height="30" fill="#FFFFFF"/>
+  <text x="250" y="1060" class="poppins" font-size="14" fill="#6B4F3A">Product Image</text>
+  <text x="150" y="1205" class="poppins" font-size="20" fill="#2C2420" font-weight="600">Cappuccino</text>
+  <text x="150" y="1235" class="poppins" font-size="13" fill="#6a5f58">Rich espresso topped with velvety foam.</text>
+  <text x="150" y="1295" class="poppins" font-size="22" fill="#6B4F3A" font-weight="700">PKR 550</text>
+
+  <rect x="540" y="930" width="360" height="420" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="540" y="930" width="360" height="240" rx="14" fill="#EAE0D6"/>
+  <rect x="540" y="1140" width="360" height="30" fill="#FFFFFF"/>
+  <text x="670" y="1060" class="poppins" font-size="14" fill="#6B4F3A">Product Image</text>
+  <text x="570" y="1205" class="poppins" font-size="20" fill="#2C2420" font-weight="600">Chocolate Brownie</text>
+  <text x="570" y="1235" class="poppins" font-size="13" fill="#6a5f58">Fudgy, warm, and full of chocolate goodness.</text>
+  <text x="570" y="1295" class="poppins" font-size="22" fill="#6B4F3A" font-weight="700">PKR 450</text>
+
+  <rect x="960" y="930" width="360" height="420" rx="14" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <rect x="960" y="930" width="360" height="240" rx="14" fill="#EAE0D6"/>
+  <rect x="960" y="1140" width="360" height="30" fill="#FFFFFF"/>
+  <text x="1090" y="1060" class="poppins" font-size="14" fill="#6B4F3A">Product Image</text>
+  <text x="990" y="1205" class="poppins" font-size="20" fill="#2C2420" font-weight="600">Iced Mocha</text>
+  <text x="990" y="1235" class="poppins" font-size="13" fill="#6a5f58">Chilled espresso, chocolate, and milk.</text>
+  <text x="990" y="1295" class="poppins" font-size="22" fill="#6B4F3A" font-weight="700">PKR 750</text>
+
+  <!-- Offer banner -->
+  <rect x="60" y="1410" width="1320" height="200" fill="#6B4F3A"/>
+  <text x="560" y="1475" class="poppins" font-size="32" fill="#FFFFFF" font-weight="700">A Little Treat For You</text>
+  <text x="485" y="1515" class="poppins" font-size="15" fill="#F6F1EC">Click below to reveal today's special offer from Brown Society.</text>
+  <rect x="635" y="1540" width="170" height="48" rx="6" fill="#FFFFFF"/>
+  <text x="665" y="1571" class="poppins" font-size="15" fill="#6B4F3A" font-weight="600">Today's Offer</text>
+
+  <!-- Opening hours -->
+  <rect x="60" y="1610" width="1320" height="360" fill="#F6F1EC"/>
+  <text x="660" y="1680" class="poppins" font-size="13" fill="#6B4F3A" font-weight="600" letter-spacing="2">VISIT US</text>
+  <text x="540" y="1720" class="poppins" font-size="34" fill="#2C2420" font-weight="700">Opening Hours &amp; Contact</text>
+
+  <rect x="180" y="1760" width="300" height="160" rx="12" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <text x="275" y="1810" class="poppins" font-size="16" fill="#6B4F3A" font-weight="600">Opening Hours</text>
+  <text x="220" y="1845" class="poppins" font-size="13" fill="#5a504a">Mon - Sat: 8:00 AM - 10:00 PM</text>
+  <text x="235" y="1870" class="poppins" font-size="13" fill="#5a504a">Sunday: 10:00 AM - 8:00 PM</text>
+
+  <rect x="570" y="1760" width="300" height="160" rx="12" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <text x="665" y="1810" class="poppins" font-size="16" fill="#6B4F3A" font-weight="600">Our Location</text>
+  <text x="640" y="1845" class="poppins" font-size="13" fill="#5a504a">Shop 5, Food Street</text>
+  <text x="660" y="1870" class="poppins" font-size="13" fill="#5a504a">Lahore, Pakistan</text>
+
+  <rect x="960" y="1760" width="300" height="160" rx="12" fill="#FFFFFF" stroke="#EFE6DD"/>
+  <text x="1060" y="1810" class="poppins" font-size="16" fill="#6B4F3A" font-weight="600">Get In Touch</text>
+  <text x="1015" y="1845" class="poppins" font-size="13" fill="#5a504a">+92 300 1234567</text>
+  <text x="1005" y="1870" class="poppins" font-size="13" fill="#5a504a">hello@brownsociety.pk</text>
+
+  <!-- Footer -->
+  <rect x="60" y="1970" width="1320" height="170" fill="#2C2420"/>
+  <text x="120" y="2035" class="poppins" font-size="26" fill="#F6F1EC" font-weight="700">Brown Society</text>
+  <text x="120" y="2065" class="poppins" font-size="13" fill="#D9CFC6">Fresh coffee, warm moments.</text>
+  <text x="700" y="2035" class="poppins" font-size="14" fill="#FFFFFF" font-weight="600">Quick Links</text>
+  <text x="700" y="2065" class="poppins" font-size="13" fill="#D9CFC6">Home  |  Menu  |  Order Now</text>
+  <text x="1050" y="2035" class="poppins" font-size="14" fill="#FFFFFF" font-weight="600">Contact</text>
+  <text x="1050" y="2065" class="poppins" font-size="13" fill="#D9CFC6">+92 300 1234567</text>
+  <line x1="120" y1="2095" x2="1320" y2="2095" stroke="#555" stroke-width="1"/>
+  <text x="575" y="2130" class="poppins" font-size="12" fill="#BBA99D">© 2026 Brown Society. All rights reserved.</text>
+</svg>

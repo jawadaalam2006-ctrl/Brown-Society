@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs><style>.poppins { font-family: 'Poppins', Arial, sans-serif; }</style></defs>
+  <rect width="1440" height="900" fill="#FFF9F5"/>
+  <text x="60" y="50" class="poppins" font-size="20" fill="#6B4F3A" font-weight="600">FIGMA DESIGN REFERENCE — THANK YOU SCREEN (MODAL) — Brown Society</text>
+  <text x="60" y="78" class="poppins" font-size="14" fill="#6a5f58">This screen appears when the main "Order Now" button is clicked on the Home page.</text>
+
+  <rect x="60" y="110" width="1320" height="730" rx="8" fill="#EAE0D6"/>
+  <rect x="60" y="110" width="1320" height="730" rx="8" fill="#2C2420" opacity="0.35"/>
+  <text x="540" y="250" class="poppins" font-size="16" fill="#FFFFFF" opacity="0.8">(Home page behind, dimmed)</text>
+
+  <rect x="470" y="300" width="500" height="360" rx="16" fill="#FFFFFF"/>
+  <circle cx="720" cy="370" r="38" fill="#F6F1EC"/>
+  <text x="705" y="382" class="poppins" font-size="34" fill="#6B4F3A" font-weight="700">&#10003;</text>
+  <text x="620" y="450" class="poppins" font-size="36" fill="#2C2420" font-weight="700">Thank You!</text>
+  <text x="530" y="490" class="poppins" font-size="14" fill="#6a5f58">Thank you for choosing Brown Society.</text>
+  <text x="500" y="512" class="poppins" font-size="14" fill="#6a5f58">Your fresh coffee and treats are just a click away.</text>
+  <rect x="610" y="545" width="220" height="50" rx="6" fill="#6B4F3A"/>
+  <text x="655" y="576" class="poppins" font-size="15" fill="#FFFFFF" font-weight="600">Go to Order Page</text>
+  <rect x="660" y="605" width="120" height="38" rx="6" fill="transparent" stroke="#6B4F3A" stroke-width="2"/>
+  <text x="698" y="630" class="poppins" font-size="13" fill="#6B4F3A" font-weight="600">Close</text>
+</svg>

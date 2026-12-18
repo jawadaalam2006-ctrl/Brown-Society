@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brown Society | Fresh Coffee, Warm Moments</title>
+  <meta name="description" content="Brown Society - fresh coffee, snacks, and sweet treats. Order your favorite drink and enjoy a warm cafe experience.">
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER / MENU ==================== -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Brown Society</span>
+        <span class="brand-slogan">Fresh coffee, warm moments.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Menu</a></li>
+          <li><a href="order.html">Order Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== HERO / WELCOME SECTION ==================== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-tag">Brewed Fresh Daily</span>
+        <h1>Good coffee, <span>good mood.</span></h1>
+        <p>Welcome to Brown Society, your cozy neighborhood spot for freshly brewed coffee, tasty snacks, and sweet treats. Take a break, relax, and enjoy every sip.</p>
+        <!-- Main action button: opens the Thank You screen -->
+        <button class="btn" onclick="openThankYou()">Order Now</button>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&h=1100&fit=crop" alt="A cup of fresh coffee on a wooden table">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED PRODUCTS ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Customer Favorites</span>
+        <h2>Featured Picks</h2>
+        <p>Our most-loved drinks and treats, made with care and served with a smile.</p>
+      </div>
+
+      <div class="featured-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&h=800&fit=crop" alt="Cappuccino with latte art">
+          <div class="card-body">
+            <h3>Cappuccino</h3>
+            <p class="description">Rich espresso topped with velvety foam, a classic favorite for coffee lovers.</p>
+            <p class="price">PKR 550</p>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&h=800&fit=crop" alt="Chocolate brownie on a plate">
+          <div class="card-body">
+            <h3>Chocolate Brownie</h3>
+            <p class="description">Fudgy, warm, and full of chocolate goodness. Perfect with your coffee.</p>
+            <p class="price">PKR 450</p>
+          </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1530373239216-42518e6b4063?w=800&h=800&fit=crop" alt="Iced mocha coffee in a glass">
+          <div class="card-body">
+            <h3>Iced Mocha</h3>
+            <p class="description">A chilled blend of espresso, chocolate, and milk for a refreshing boost.</p>
+            <p class="price">PKR 750</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TODAY'S OFFER ==================== -->
+  <section class="offer-banner">
+    <div class="container">
+      <h2>A Little Treat For You</h2>
+      <p>Click below to reveal today's special offer from Brown Society.</p>
+      <button class="btn" onclick="showOffer()">Today's Offer</button>
+      <div id="offer-message" class="offer-message">
+        <strong>Today's Offer:</strong> Buy any coffee and get a <strong>FREE cookie</strong>! 
+        Plus, enjoy <strong>FREE delivery</strong> when you order 5 or more items. 
+        Visit our Order page to place your order today.
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OPENING HOURS / INFO ==================== -->
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Visit Us</span>
+        <h2>Opening Hours &amp; Contact</h2>
+        <p>Drop by for a cup or place your order online. We're happy to serve you.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="icon">&#128337;</div>
+          <h3>Opening Hours</h3>
+          <p><strong>Monday - Saturday:</strong> 8:00 AM - 10:00 PM</p>
+          <p><strong>Sunday:</strong> 10:00 AM - 8:00 PM</p>
+        </div>
+
+        <div class="info-card">
+          <div class="icon">&#128205;</div>
+          <h3>Our Location</h3>
+          <p>Shop 5, Food Street</p>
+          <p>Lahore, Pakistan</p>
+        </div>
+
+        <div class="info-card">
+          <div class="icon">&#128222;</div>
+          <h3>Get In Touch</h3>
+          <p><strong>Phone:</strong> +92 300 1234567</p>
+          <p><strong>Email:</strong> hello@brownsociety.pk</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">Brown Society</span>
+          <p>Fresh coffee, warm moments. Your cozy spot for coffee, snacks, and sweet treats.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Menu</a>
+          <a href="order.html">Order Now</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Shop 5, Food Street, Lahore</p>
+          <p>+92 300 1234567</p>
+          <p>hello@brownsociety.pk</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Brown Society. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== THANK YOU MODAL (Screen) ==================== -->
+  <div id="thankyou-modal" class="modal-overlay" onclick="closeThankYouOutside(event)">
+    <div class="modal">
+      <div class="modal-icon">&#10003;</div>
+      <h2>Thank You!</h2>
+      <p>Thank you for choosing Brown Society. Your fresh coffee and treats are just a click away. Place your order now!</p>
+      <a href="order.html" class="btn">Go to Order Page</a>
+      <p style="margin-top: 14px; margin-bottom: 0;">
+        <button class="btn btn-outline" onclick="closeThankYou()" style="padding: 10px 22px;">Close</button>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

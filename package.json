@@ -1,0 +1,10 @@
+{
+  "name": "brown-society",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brown Society - simple static website project (HTML, CSS, JS)",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

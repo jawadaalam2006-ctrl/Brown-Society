@@ -1,0 +1,5 @@
+# Local dev server (optional to commit)
+# This project is static (HTML/CSS/JS). The server.js is only for "npm run dev".
+.DS_Store
+Thumbs.db
+.vercel
